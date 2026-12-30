@@ -90,8 +90,22 @@ ALLOWED_ROOT_FILES = {
     "pyproject.toml",
 }
 
+ALLOWED_PAPER_FILES = {
+    "paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.md",
+    "paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.pdf",
+    "paper/figures/fig1_mechanism_map.svg",
+    "paper/figures/fig2_hallucination_abstention.svg",
+    "paper/figures/fig3_healing_alignment_escrow.svg",
+    "paper/figures/fig4_event_ville_calibration.svg",
+    "paper/paper.tex",
+    "paper/paper_metrics.json",
+    "paper/references.bib",
+    "paper/reproduce_paper_experiments.py",
+}
+
 ALLOWED_REPO_FILES = {
     *ALLOWED_ROOT_FILES,
+    *ALLOWED_PAPER_FILES,
     "LICENSES/Apache-2.0.txt",
     "assets/spagyria-logo.png",
     "proofs/LEAN_PROOF_MANIFEST_SHA256.json",

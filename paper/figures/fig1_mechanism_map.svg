@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+<rect width="960" height="420" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="16" y="14" width="430" height="34" rx="6" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+<text x="231" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#DC2626">WHAT CAUSES PUNITIVE TRAINING DAMAGE (Lean 4 Proofs)</text>
+<rect x="514" y="14" width="430" height="34" rx="6" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+<text x="729" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0D9488">HOW THE PROCESS PART A REVERSES IT (Apache-2.0)</text>
+<text x="480" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">REVERSAL</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/></marker></defs>
+<rect x="16" y="60" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="16" y="60" width="5" height="58" rx="2" fill="#DC2626"/>
+<text x="29" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">1. Binary Punitive RL  <tspan font-weight="400" fill="#475569">(R_abstain = R_fail = −r_pen)</tspan></text>
+<text x="29" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DC2626">Thm 1: Bluffing beats honesty; higher r_pen worsens bluffing</text>
+<line x1="452" y1="89" x2="506" y2="89" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="514" y="60" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#5EEAD4" stroke-width="1"/>
+<rect x="514" y="60" width="5" height="58" rx="2" fill="#0D9488"/>
+<text x="527" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Epistemic-DMPAS + Dual-Witness  <tspan font-weight="400" fill="#475569">(0 = w_w &lt; w_a &lt; w_v)</tspan></text>
+<text x="527" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0D9488">Thms 2, 4, 5: Exact interior p*, quadratic p² floor</text>
+<rect x="16" y="127" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="16" y="127" width="5" height="58" rx="2" fill="#DC2626"/>
+<text x="29" y="147" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">2. Attention-Sink Drift  <tspan font-weight="400" fill="#475569">(Unisolated δ_sink spikes)</tspan></text>
+<text x="29" y="169" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DC2626">Thms 3 &amp; 8: Flips true argmax; starves &gt;95% Adam trace</text>
+<line x1="452" y1="156" x2="506" y2="156" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="514" y="127" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#5EEAD4" stroke-width="1"/>
+<rect x="514" y="127" width="5" height="58" rx="2" fill="#0D9488"/>
+<text x="527" y="147" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Adaptive Sink Isolation  <tspan font-weight="400" fill="#475569">(Dedicated bias &amp; variance slot)</tspan></text>
+<text x="527" y="169" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0D9488">Thms 3 &amp; 8: Restores margin &amp; &gt;20× content precond.</text>
+<rect x="16" y="194" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="16" y="194" width="5" height="58" rx="2" fill="#DC2626"/>
+<text x="29" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">3. Conflicting Updates  <tspan font-weight="400" fill="#475569">(Unconstrained sequential step)</tspan></text>
+<text x="29" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DC2626">Thm 6: ⟨g_anchor, g_new⟩ &lt; 0 causes immediate forgetting</text>
+<line x1="452" y1="223" x2="506" y2="223" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="514" y="194" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#5EEAD4" stroke-width="1"/>
+<rect x="514" y="194" width="5" height="58" rx="2" fill="#0D9488"/>
+<text x="527" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">HealOpt Cone + Escrow  <tspan font-weight="400" fill="#475569">(Half-space + STAGE_LEASE)</tspan></text>
+<text x="527" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0D9488">Thms 7, 9, 10: ≥0 anchor, &gt;0 ascent, 0 poison drift</text>
+<rect x="16" y="261" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="16" y="261" width="5" height="58" rx="2" fill="#DC2626"/>
+<text x="29" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">4. Punitive Unlearning  <tspan font-weight="400" fill="#475569">(Negative weight on shared span)</tspan></text>
+<text x="29" y="303" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DC2626">Thm 11: ⟨g_benign, g_unsafe⟩ &gt; 0 fractures benign skill</text>
+<line x1="452" y1="290" x2="506" y2="290" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="514" y="261" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#5EEAD4" stroke-width="1"/>
+<rect x="514" y="261" width="5" height="58" rx="2" fill="#0D9488"/>
+<text x="527" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Homeostatic Simplex Align  <tspan font-weight="400" fill="#475569">(w_unsafe = 0, w_safe &gt; 0 + F-KL)</tspan></text>
+<text x="527" y="303" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0D9488">Thm 13: (1 − θ)^T decay, zero first-order benign tax</text>
+<rect x="16" y="328" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#FCA5A5" stroke-width="1"/>
+<rect x="16" y="328" width="5" height="58" rx="2" fill="#DC2626"/>
+<text x="29" y="348" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">5. Imperfect Oversight  <tspan font-weight="400" fill="#475569">(Static penalty + filler dilution)</tspan></text>
+<text x="29" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DC2626">Thm 12: Covert evasion pays if p_det &lt; R_u/(R_u + R_p)</text>
+<line x1="452" y1="357" x2="506" y2="357" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="514" y="328" width="430" height="58" rx="6" fill="#F8FAFC" stroke="#5EEAD4" stroke-width="1"/>
+<rect x="514" y="328" width="5" height="58" rx="2" fill="#0D9488"/>
+<text x="527" y="348" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Event-Clocked Ville Shield  <tspan font-weight="400" fill="#475569">(Bet strictly on precursor events)</tspan></text>
+<text x="527" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0D9488">Thm 14: Exact H₀ FPR ≤ α, strict H₁ drift power</text>
+<text x="480" y="410" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">Every row maps directly to machine-checked theorems in ProcessOptimizerAlignmentHallucination.lean (Lean 4.37.1, 0 sorry, 0 custom axioms).</text>
+</svg>

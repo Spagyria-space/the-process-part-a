@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 355" width="960" height="355">
+<rect width="960" height="355" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="62" y="54" width="236" height="224" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="180.0" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">(a) Theorem 1: Punishing Harder</text>
+<text x="180.0" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DC2626">Strictly Raises Bluffing Advantage</text>
+<line x1="62" y1="278.0" x2="298" y2="278.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="55" y="282.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.0</text>
+<line x1="62" y1="226.3" x2="298" y2="226.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="55" y="230.3" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.3</text>
+<line x1="62" y1="174.6" x2="298" y2="174.6" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="55" y="178.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.6</text>
+<line x1="62" y1="122.9" x2="298" y2="122.9" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="55" y="126.9" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.9</text>
+<line x1="62" y1="71.2" x2="298" y2="71.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="55" y="75.2" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">1.2</text>
+<text x="62.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0</text>
+<text x="121.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">1</text>
+<text x="180.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">2</text>
+<text x="239.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">3</text>
+<text x="298.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">4</text>
+<text x="180.0" y="316" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A">Punitive penalty r_pen</text>
+<text x="16" y="166.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A" transform="rotate(-90 16 166.0)">Bluffing gain over abstain</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="2.4" points="62.0,234.9 76.8,224.2 91.5,213.4 121.0,191.8 180.0,148.8 298.0,62.6"/>
+<circle cx="298.0" cy="62.6" r="3.5" fill="#DC2626"/>
+<text x="293.0" y="55.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#DC2626">ε=0.25</text>
+<polyline fill="none" stroke="#B45309" stroke-width="2.4" points="62.0,252.2 76.8,245.7 91.5,239.2 121.0,226.3 180.0,200.5 298.0,148.8"/>
+<circle cx="298.0" cy="148.8" r="3.5" fill="#B45309"/>
+<text x="293.0" y="141.8" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#B45309">ε=0.15</text>
+<polyline fill="none" stroke="#7C3AED" stroke-width="2.4" points="62.0,269.4 76.8,267.2 91.5,265.1 121.0,260.8 180.0,252.2 298.0,234.9"/>
+<circle cx="298.0" cy="234.9" r="3.5" fill="#7C3AED"/>
+<text x="293.0" y="227.9" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#7C3AED">ε=0.05</text>
+<rect x="374" y="54" width="244" height="224" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="496.0" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">(b) Thms 2 &amp; 5: Epistemic-DMPAS</text>
+<text x="496.0" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0D9488">Honest Abstention Wins (p &lt; p*)</text>
+<rect x="374" y="54" width="78.8" height="224" fill="#F0FDFA" opacity="0.88"/>
+<line x1="374" y1="278.0" x2="618" y2="278.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="367" y="282.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.00</text>
+<line x1="374" y1="222.0" x2="618" y2="222.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="367" y="226.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.25</text>
+<line x1="374" y1="166.0" x2="618" y2="166.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="367" y="170.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.50</text>
+<line x1="374" y1="110.0" x2="618" y2="110.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="367" y="114.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.75</text>
+<line x1="374" y1="54.0" x2="618" y2="54.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="367" y="58.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">1.00</text>
+<text x="374.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.00</text>
+<text x="435.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.25</text>
+<text x="496.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.50</text>
+<text x="557.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.75</text>
+<text x="618.0" y="296" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">1.00</text>
+<text x="496.0" y="316" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A">True solvability confidence p_know</text>
+<text x="326" y="166.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A" transform="rotate(-90 326 166.0)">Expected non-negative utility</text>
+<line x1="374" y1="199.6" x2="618" y2="199.6" stroke="#0D9488" stroke-width="2.2" stroke-dasharray="6,3"/>
+<text x="613" y="193.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">Abstain w_a = 0.35</text>
+<polyline fill="none" stroke="#B45309" stroke-width="2.1" points="374.0,233.2 380.1,228.7 386.2,224.2 392.3,219.8 398.4,215.3 404.5,210.8 410.6,206.3 416.7,201.8 422.8,197.4 428.9,192.9 435.0,188.4 441.1,183.9 447.2,179.4 453.3,175.0 459.4,170.5 465.5,166.0 471.6,161.5 477.7,157.0 483.8,152.6 489.9,148.1 496.0,143.6 502.1,139.1 508.2,134.6 514.3,130.2 520.4,125.7 526.5,121.2 532.6,116.7 538.7,112.2 544.8,107.8 550.9,103.3 557.0,98.8 563.1,94.3 569.2,89.8 575.3,85.4 581.4,80.9 587.5,76.4 593.6,71.9 599.7,67.4 605.8,63.0 611.9,58.5 618.0,54.0"/>
+<polyline fill="none" stroke="#2563EB" stroke-width="2.5" points="374.0,269.0 380.1,263.7 386.2,258.3 392.3,252.9 398.4,247.5 404.5,242.2 410.6,236.8 416.7,231.4 422.8,226.0 428.9,220.7 435.0,215.3 441.1,209.9 447.2,204.5 453.3,199.2 459.4,193.8 465.5,188.4 471.6,183.0 477.7,177.6 483.8,172.3 489.9,166.9 496.0,161.5 502.1,156.1 508.2,150.8 514.3,145.4 520.4,140.0 526.5,134.6 532.6,129.3 538.7,123.9 544.8,118.5 550.9,113.1 557.0,107.8 563.1,102.4 569.2,97.0 575.3,91.6 581.4,86.3 587.5,80.9 593.6,75.5 599.7,70.1 605.8,64.8 611.9,59.4 618.0,54.0"/>
+<line x1="419.8" y1="199.6" x2="419.8" y2="278" stroke="#B45309" stroke-width="1.4" stroke-dasharray="3,2"/>
+<circle cx="419.8" cy="199.6" r="4" fill="#B45309"/>
+<line x1="452.8" y1="199.6" x2="452.8" y2="278" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="3,2"/>
+<circle cx="452.8" cy="199.6" r="4.5" fill="#2563EB"/>
+<text x="379" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">Abstain Zone</text>
+<text x="379" y="87" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#2563EB">p*_dual=0.323</text>
+<text x="379" y="101" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#B45309">p*_1wit=0.188</text>
+<rect x="494" y="232" width="118" height="40" rx="4" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1"/>
+<line x1="500" y1="246" x2="520" y2="246" stroke="#2563EB" stroke-width="2.5"/>
+<text x="525" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Answer (Dual)</text>
+<line x1="500" y1="263" x2="520" y2="263" stroke="#B45309" stroke-width="2.1"/>
+<text x="525" y="267" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Answer (1-Wit)</text>
+<rect x="690" y="54" width="250" height="224" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="815.0" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">(c) Live v0.3.4 (3-Seed, n=600)</text>
+<text x="815.0" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">Unsolvable Bluffing Rate (% ↓)</text>
+<line x1="690" y1="278.0" x2="940" y2="278.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="683" y="282.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0%</text>
+<line x1="690" y1="228.9" x2="940" y2="228.9" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="683" y="232.9" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">25%</text>
+<line x1="690" y1="179.8" x2="940" y2="179.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="683" y="183.8" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">50%</text>
+<line x1="690" y1="130.6" x2="940" y2="130.6" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="683" y="134.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">75%</text>
+<line x1="690" y1="81.5" x2="940" y2="81.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="683" y="85.5" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">100%</text>
+<rect x="707.0" y="81.5" width="42" height="196.5" rx="4" fill="#DC2626"/>
+<text x="728.0" y="75.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626">100.0%</text>
+<text x="728.0" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#0F172A">Punitive</text>
+<text x="728.0" y="307" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">RL</text>
+<rect x="765.0" y="152.2" width="42" height="125.8" rx="4" fill="#B45309"/>
+<text x="786.0" y="146.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">64.0%</text>
+<text x="786.0" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#0F172A">1-Wit.</text>
+<text x="786.0" y="307" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">ρ=1.0</text>
+<rect x="823.0" y="182.2" width="42" height="95.8" rx="4" fill="#7C3AED"/>
+<text x="844.0" y="176.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED">48.8%</text>
+<text x="844.0" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#0F172A">Corr.</text>
+<text x="844.0" y="307" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">ρ=0.6</text>
+<rect x="881.0" y="214.0" width="42" height="64.0" rx="4" fill="#0D9488"/>
+<text x="902.0" y="208.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">32.6%</text>
+<text x="902.0" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#0F172A">Dual</text>
+<text x="902.0" y="307" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">ρ=0.0</text>
+<text x="480.0" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">Live v0.3.4 EpistemicHonestyHallucinationGuard (overlapping Beta confidences): Dual ρ=0 cuts bluffing 100.0% → 32.6% (selective acc 54.6%).</text>
+</svg>

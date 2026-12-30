@@ -9,6 +9,19 @@
   <em>Ad astra, minimo dolore; rosa in tenebris floret.</em>
 </p>
 
+<p align="center">
+  <a href="paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.pdf"><strong>Read the Paper (PDF)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.md">Markdown Preprint</a>
+  &nbsp;·&nbsp;
+  <a href="proofs/ProcessOptimizerAlignmentHallucination.lean">14 Lean 4 Proofs (0 sorry)</a>
+  &nbsp;·&nbsp;
+  <a href="#installation">Install (Apache-2.0)</a>
+</p>
+<p align="center">
+  <sub><strong>Start here:</strong> Formal Lean 4 proofs &amp; live experiments showing why punishing AI models drives bluffing/hallucination, sycophancy, reward hacking, alignment fracture, covert evasion, and silent update drift — and how <code>w_eff &ge; 0</code> operators reverse it. <em>(Research &amp; Apache-2.0 tooling — not a safety certification.)</em></sub>
+</p>
+
 Standard post-training (negative-gradient preference penalties, punitive RLHF/DPO, and forced-answer grading) routinely damages base models: penalizing bad outputs pushes models into confident hallucination, sycophancy, mode collapse, overconfident logits, and silent capability loss.
 
 **The Process — Part A** (`the_process.part_a_gentle`, package `the-process-part-a`) is a standalone, pure **[Apache-2.0](LICENSE)** Python library (`41` exports, `$0` forever across every model scale) built to **diagnose, stop, and reverse punitive training damage**:
@@ -40,6 +53,7 @@ PEP 420 namespace packaging is used intentionally (no `the_process/__init__.py`)
 
 ## Companion Documents
 
+- [`paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.pdf`](paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.pdf) ([Markdown](paper/The_Process_Part_A_Reversing_Punitive_Training_Damage.md) · [LaTeX](paper/paper.tex) · [Reproduce](paper/reproduce_paper_experiments.py)) — Companion research paper with all 14 Lean 4 proofs & reproducible `v0.3.4` experiments
 - [`LICENSE`](LICENSE) & [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt) — Verbatim Apache License, Version 2.0
 - [`NOTICE`](NOTICE) — Copyright and attribution notice
 - [`SAFETY_CHARTER.md`](SAFETY_CHARTER.md) — Anti-punitive AI safety mission statement
