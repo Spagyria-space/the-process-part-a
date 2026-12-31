@@ -39,7 +39,7 @@ Standard post-training (negative-gradient preference penalties, punitive RLHF/DP
 | `dmpas_gentle_forge.py` | `10` | Non-punitive weight envelopes (`w_eff >= 0`), prefix scaffolds, Top-K forward-KL anchor, Fisher homeostat, spectral norm guard, anytime Ville health canary |
 | `heal_optimizer_and_alignment.py` | `15` | Non-punitive optimizers (`GentleHealOptimizer`, `HealOptCoreV4`/`V5`), reversible `LoRAStageLeaseEscrow`, anchor-cone & kurtosis guards, single-pass uncertainty/abstention guards, `BolusWashEventVilleShieldV4`, homeostatic safety aligners |
 | `perplexity_decomposition.py` | `4` | Logit temperature calibration (`LogitTemperatureHomeostat` `tau*`), 4-term `PPL*` diagnostic breakdown, bifurcation-weighted gentle forward-KL loss |
-| `verifiers_and_cegis.py` | `11` | Deterministic math & Python AST/doctest verifiers, witness-gated CEGIS loop, correlated majority floor, Walsh-Hadamard ensemble, `GracefulSymbiosisGuard` |
+| `verifiers_and_cegis.py` | `11` | Deterministic math & Python AST/doctest verifiers, witness-gated CEGIS loop, correlated majority floor, Walsh-Hadamard ensemble, `GracefulSymbiosisGuard` (including interactive permission-first `evaluate_tool_turn` `STAGE_LEASE_CHECKIN` tool & external-path guard) |
 
 ## Installation
 
